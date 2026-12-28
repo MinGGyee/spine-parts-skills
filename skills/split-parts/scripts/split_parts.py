@@ -382,6 +382,8 @@ def main():
     tool = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../clean-seams/scripts/clean_seams.py")
     if a.no_clean or not os.path.exists(tool): print("border cleaning skipped")
     elif subprocess.run([sys.executable, tool, f"{a.out}/{stem}_parts.psd", "--out", f"{a.out}/clean"]).returncode: print("border cleaning FAILED; the uncleaned PSD is still usable")
+    lost = sorted({m for (n, m), j in jobs.items() if not j.result()})
+    if lost: print("NOTE: no picture from", ", ".join(lost), "- the result uses only what the other model painted, or is empty there. See log.txt in the fill folders of", work)
     print("done:", os.path.abspath(a.out))
 
 
