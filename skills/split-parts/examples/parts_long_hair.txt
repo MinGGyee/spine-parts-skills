@@ -1,0 +1,8 @@
+- cape: the long cloak that hangs behind the whole body, outer side and lining, with its tassels, as ONE continuous mass that also continues behind the legs, skirt, arms and back hair. It is the backmost part (lowest z)
+- hair_back: all long back hair on both sides as ONE continuous mass that also continues behind the head, torso, sleeves and hands. Just in front of the cape, behind everything else
+- leg_R: thigh, stocking, shoe only, no cape lining
+- leg_L: thigh, stocking, shoe only, no cape lining
+- torso: neck, short shoulder capelet, brooch, chest, belt, bags, skirt. No long cloak, no back hair
+- arm_R: sleeve, hand AND the staff held in it
+- arm_L: sleeve, hand
+- head: face, ears, hood with its ornaments, bangs and the short front side locks that fall in front of the chest. No long back hair
